@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 30px;
+
+  /* Background image + gradient overlay */
+  background: 
+    linear-gradient(to bottom right, rgba(137, 247, 254, 0.7), rgba(102, 166, 255, 0.7)),
+    url('bk.jpg'); /* replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+
+h1 {
+  font-size: 2.2em;
+}
+
+p {
+  font-size: 1.05em;
+}
+
+.count {
+  font-size: 3.5em;
+  color: #ffeb3b;
+  margin-top: 12px;
+}
+
+.controls {
+  margin-top: 18px;
+}
+
+button {
+  margin: 8px 6px;
+  font-size: 0.95em;
+  padding: 10px 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff9800;
+  color: white;
+}
+
+.upload-section {
+  margin-top: 22px;
+}
+
+input[type="file"] {
+  margin-top: 10px;
+}
+
+.camera-area {
+  position: relative;
+  display: inline-block;
+  margin-top: 18px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+#video {
+  width: 320px;
+  height: 240px;
+  background: #000;
+  display: block;
+}
+
+#overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 320px;
+  height: 240px;
+  pointer-events: none;
+}
+
+.status {
+  margin-top: 12px;
+  font-weight: bold;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Yawn Counter (Scanner)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>😪 Digital Vaayi nokki — Scanner Mode</h1>
+  <p>Did you just yawn while i look at you?</p>
+  <p><h3>click on I YAWN button while yawning!</h3></p>
+  <div class="count" id="count">0</div>
+
+  <div class="controls">
+    <button id="yawnBtn">I Yawned (manual)</button>
+    <button id="startCamBtn">Start Camera Scanner</button>
+    <button id="stopCamBtn" disabled>Stop Camera</button>
+  </div>
+
+  <div class="camera-area">
+    <video id="video" autoplay muted playsinline></video>
+    <canvas id="overlay"></canvas>
+  </div>
+
+  <div class="upload-section">
+    <input type="file" id="yawnPhoto" accept="image/*">
+    <button id="uploadBtn">Upload your nice Photo</button>
+  </div>
+
+  <p id="status" class="status">Status: idle</p>
+
+  <!-- MediaPipe libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
